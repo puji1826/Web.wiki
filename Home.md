@@ -49,5 +49,5 @@ Created a new project and add a new .html file to the project.
 
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(68).png)
 
-Run the .html file 
+Run the hello.html file 
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(69).png)
