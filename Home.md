@@ -36,4 +36,19 @@ Created an account in WebStorm  using UMKC student email id
 Installing the WebStorm IDE desktop 
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(63).png)
 
+![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(64).png)
+
+Successfully installed  WebStorm IDE.
+![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(65).png)
+
+Create a new project in WebStorm 
+![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(66).png)
+
+Created a new project and add a new .html file to the project.
+![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(67).png)
+
+![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(68).png)
+
+
+https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(68).png
 
