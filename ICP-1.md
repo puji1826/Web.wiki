@@ -33,8 +33,13 @@ Look for the file on cloud
 Created an account in WebStorm  using UMKC student email id
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(61).png)
 
+I have fork the angular page the link which you provied in lesson one
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(70).png)
+
+created an issue
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(71).png)
+
+created a new branch and modified the file and did the pull request
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(72).png)
 
 Installing the WebStorm IDE desktop 
