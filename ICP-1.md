@@ -9,7 +9,7 @@ created a new repository
 Repository is created
 
 
-![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(52).png)
+![](https://github.com/puji1826/Web/blob/main/ICP-1/documentation/Screenshot%20(52).png)
 
 Install GitHub Desktop
 ![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(53).png)
