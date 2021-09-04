@@ -4,7 +4,7 @@ Created a account in GitHub.com.
 
 created a new repository
 
-![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(51).png)
+![](https://github.com/puji1826/Web/blob/main/ICP-1/documentation/Screenshot%20(51).png)
 
 Repository is created
 
