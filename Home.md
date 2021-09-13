@@ -43,7 +43,7 @@ TASK-2
 
 **RWD TASK**
 
-Step 1:Enter your name in h1 and designation in h3.
+Step 1:Enter your name in h1 and designation in h3.and bootstrap links in the header tags
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-3/doc/Screenshot%20(105).png)
 
