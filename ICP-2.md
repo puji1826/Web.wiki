@@ -28,7 +28,7 @@ ICP 2
 ![](https://github.com/puji1826/Web/blob/main/ICP-2/wiki%20sc/Screenshot%20(84).png)
 
 when you click image, it redirects you to the location of the image in a new tab
-https://github.com/puji1826/Web/blob/main/ICP-2/wiki%20sc/Screenshot%20(112).png
+![](https://github.com/puji1826/Web/blob/main/ICP-2/wiki%20sc/Screenshot%20(112).png)
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-2/wiki%20sc/Screenshot%20(86).png)
 
