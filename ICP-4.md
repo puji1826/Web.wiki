@@ -28,5 +28,39 @@ Write the Java script by  using document.getElementById  to hover an image to di
 ![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(117).png)
 
 
-Task 2: Find Me
-Create an app which makes the call to the GitHub API (https://api.github.com/) and displays user's account details when any user is searched by username
+**Task 2: Find Me**
+**Create an app which makes the call to the GitHub API (https://api.github.com/) and displays user's account details when any user is searched by username**
+
+**Implementation**
+
+**HTML Code**
+
+Create a html page provide the bootstrap,javascript and jquery links in  the header tag and provide label for the username and button to search for the user 
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(118).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(119).png)
+
+**CSS code**
+
+Design your own styles for the Web page
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(122).png)
+
+**jquery code**
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(123).png)
+
+**JavaScript code**
+
+Create a get request with given username and Show/Hide user details if user is found/not found.
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(120).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(121).png)
+
+**Output**
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(124).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(125).png)
