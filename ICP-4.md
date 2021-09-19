@@ -63,6 +63,6 @@ Create a get request with given username and Show/Hide user details if user is f
 
 **Output**
 
-![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(124).png)
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(126).png)
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(125).png)
