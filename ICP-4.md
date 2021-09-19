@@ -2,20 +2,30 @@
 
 ***
 
-Task 1: Hover Image
-When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text.
+**Task 1: Hover Image**
+**When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text.**
 
 **Implementation**
-HTML Code
+
+**HTML Code**
 ![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(113).png)
 
-CSS Code
+**CSS Code**
 ![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(115).png)
 
-Java Code:
+**Java Code:**
+
 Write the Java script by  using document.getElementById  to hover an image to display there
+
 ![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(114).png)
 
+**Output-1**
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(116).png)
+
+**Output-2**
+
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(117).png)
 
 
 Task 2: Find Me
