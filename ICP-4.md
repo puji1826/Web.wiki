@@ -21,11 +21,10 @@ Write the Java script by  using document.getElementById  to hover an image to di
 
 **Output-1**
 
-![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(116).png)
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(128).png)
 
 **Output-2**
-
-![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(117).png)
+![](https://github.com/puji1826/Web/blob/main/ICP-4/documention/Screenshot%20(129).png)
 
 ***
 
