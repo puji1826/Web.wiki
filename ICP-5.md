@@ -34,8 +34,7 @@ step3: The submitNewItem function takes the submission entry variable and adds i
 Output:
 Application look and feel:
 
-![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(171).png)
-
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/main.PNG)
 **TODO APP output**
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/todo.PNG)
