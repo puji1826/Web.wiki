@@ -21,7 +21,7 @@ Then I added the following code to the routing module to provide page routing fo
 The  the page contains is input group of a textbox and button using Bootstrap to enter a task and pass it to the typescript variable submission and run the submitNewItem function when the button is clicked:
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(159).png)
 
-step2: provide the requried styles in app.component.html
+step2: provide the requried styles in app.component.css
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(162).png)
 
@@ -31,6 +31,31 @@ step3: The submitNewItem function takes the submission entry variable and adds i
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(164).png)
 
+Output:
+Application look and feel:
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(171).png)
+
+**TODO APP output**
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/todo.PNG)
+
+**Task 2**
+
+**Countdown Timer**
+
+Implementation:
+Input group to accept user input for a target date including a textbox and a submit button. When the submit button is clicked, the function setTime is called The styling for this first section is mostly Bootstrap, but the header has styling specified to change the font color to white and center it:
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(166).png)
+
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(167).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(168).png)
+
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(165).png)
 
 
 
