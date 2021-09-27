@@ -61,7 +61,7 @@ step 3: provide styles in timer.ccomponent.html
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(165).png)
 
 **output**
-![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(69).png)
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/timer.PNG)
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(172).png)
 
