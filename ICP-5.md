@@ -52,12 +52,18 @@ Input group to accept user input for a target date including a textbox and a sub
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(167).png)
 
+step 2:
+The countTime function is called every second to display the countdown as long as the countdown is not negative. The display is updated by using the days, hours, minutes and seconds variables that are set in this function by taking the difference between the target time and current time and determining the amount of each unit in the time:
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(168).png)
 
+step 3: provide styles in timer.ccomponent.html
 
 ![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(165).png)
 
+**output**
+![](https://github.com/puji1826/Web/blob/main/documentation/Screenshot%20(69).png)
 
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(172).png)
 
 
 
