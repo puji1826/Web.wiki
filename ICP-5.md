@@ -1,0 +1,38 @@
+**Web Mobile Programming ICP5**
+
+**Name: Pujitha Talluri**
+
+
+***
+
+Task 1
+
+To-do application
+
+**Implementation:** 
+
+The first step was to create a new project with the command in the terminal:
+ng new ICP5new
+After entering this command, I was asked to specify if routing should be added, which I chose "yes", and the styling, which I chose CSS. Next, I created  Timer components respectively.
+Then I added the following code to the routing module to provide page routing for the timer and app module
+
+**Source Code: app.component.html**
+
+The  the page contains is input group of a textbox and button using Bootstrap to enter a task and pass it to the typescript variable submission and run the submitNewItem function when the button is clicked:
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(159).png)
+
+step2: provide the requried styles in app.component.html
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(162).png)
+
+step3: The submitNewItem function takes the submission entry variable and adds it to the items list as a list of the task and a boolean of whether the task has been completed. After the user clicks the add list button, the task is added to the list and another items can be added by entering a new task in the textbox and pressing submit again
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(163).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(164).png)
+
+
+
+
+
+
