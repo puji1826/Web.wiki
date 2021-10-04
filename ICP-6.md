@@ -29,5 +29,57 @@ I have created applications on Four Square and EDAMAM API recipe data.
 
 **Template file to find restaurents**
 
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(173).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(174).png)
+
+.ts file to find restaurents
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(175).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(176).png)
+
+**OUTPUT**
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(177).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(178).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(179).png)![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(180).png)
+
+**TASK: Create a Recipe  Search application**
+
+**I have implemented routing in this task and created  menu options and the page gets routed based on the selection.**
+
+**Angular provides the Routing module which is very efficient.**
+
+**Using the HttpClient, I have mage get request call to get the data based on the user request.**
+
+**The user can use the text-boxes to search the recipe, these inputs are passed as query parameters to fetch the data.**
+
+**The user can also subscribe to the newsletter from the home page.**
+
+**SOURCE**
+
+**Template file to find the recipe**
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(180).png)
+
+.ts file to find the recipe
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(181).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(182).png)
+
+**OUTPUT**
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(183).png)
+
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(184).png)
+
+
+
+
+
+
 
 
