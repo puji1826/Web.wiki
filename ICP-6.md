@@ -1,6 +1,8 @@
 **WEB AND MOBILE PROGRAMMING**
 **Introduction:**
+
 **This ICP is based on Angular Routing and Restful APIs.**
+
 
 ***
 API Endpoint:
@@ -20,6 +22,9 @@ I have created applications on Four Square and EDAMAM API recipe data.
 **To run application, navigate through source folder in command prompt and run ng-serve**
 
 **Application will open browser to http://localhost:4200/ where you can view page**
+
+***
+
 
 **Task 1:**
 
