@@ -50,7 +50,7 @@ I have created applications on Four Square and EDAMAM API recipe data.
 
 ![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(178).png)
 
-![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(179).png)![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(180).png)
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(179).png)![]
 
 **TASK: Create a Recipe  Search application**
 
