@@ -23,6 +23,17 @@ I have created applications on Four Square and EDAMAM API recipe data.
 
 **Application will open browser to http://localhost:4200/ where you can view page**
 
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(185).png)
+
+Create an Account using https://developer.edamam.com/
+
+Login to the Account and create an application for the Recipe search.
+
+Refer to https://developer.edamam.com/admin/applications documentation and pass the query parameters as required.
+
+Use the App id and Application Keys for the API request that you make.
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(186).png)
+
 ***
 
 
@@ -52,7 +63,8 @@ I have created applications on Four Square and EDAMAM API recipe data.
 
 ![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(179).png)![]
 
-**TASK: Create a Recipe  Search application**
+**TASK 2: Create a Recipe  Search application**
+
 
 **I have implemented routing in this task and created  menu options and the page gets routed based on the selection.**
 
