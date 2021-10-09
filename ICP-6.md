@@ -75,7 +75,6 @@ Use the App id and Application Keys for the API request that you make.
 
 **The user can use the text-boxes to search the recipe, these inputs are passed as query parameters to fetch the data.**
 
-**The user can also subscribe to the newsletter from the home page.**
 
 **SOURCE**
 
