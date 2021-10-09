@@ -52,8 +52,7 @@ Use the App id and Application Keys for the API request that you make.
 
 .ts file to find restaurents
 
-![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(175).png)
-
+![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/documentation/Screenshot%20(191).png)
 ![](https://github.com/puji1826/Web/blob/main/ICP%206/documentation/Screenshot%20(176).png)
 
 **OUTPUT**
