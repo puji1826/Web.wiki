@@ -37,6 +37,22 @@ The database i used was local instance of the MongoDB  the connection string for
 
 ![](https://github.com/puji1826/Web/blob/main/ICP7/doc/WhatsApp%20Image%202021-10-10%20at%2011.27.26%20PM%20(3).jpeg)
 
+**Edit Book**
+
+Here in  Edit Book page consists of a form with data entered into the fields from the database allows the user to change the fields and submit the changes. and then  there is a button allowing the user to return to the Book List page.
+
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/WhatsApp%20Image%202021-10-10%20at%2011.27.26%20PM%20(2).jpeg)
+
+The typescript configure  the form  applies the form validation then sets each value from the data for the book from the database. It also contains a method to allow the submission of the edited data.
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/WhatsApp%20Image%202021-10-10%20at%2011.52.36%20PM.jpeg)
+
+
+
+
+
+
 
 
 
