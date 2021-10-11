@@ -55,8 +55,7 @@ The typescript configure  the form  applies the form validation then sets each v
 **Output:**
 
 **List of Books**
-
-![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.08.53%20PM.png)
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.11.50%20PM.png)
 
 **Adding a new Book**
 
@@ -73,6 +72,9 @@ Book details after updating the book Author name.
 
 ![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.11.38%20PM.png)
 
+List of books page after deleting the book 
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.08.53%20PM.png)
 
 
 
