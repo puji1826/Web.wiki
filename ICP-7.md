@@ -48,6 +48,24 @@ The typescript configure  the form  applies the form validation then sets each v
 
 ![](https://github.com/puji1826/Web/blob/main/ICP7/doc/WhatsApp%20Image%202021-10-10%20at%2011.52.36%20PM.jpeg)
 
+**HTTP call logs**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.08.27%20PM.png)
+
+**Output:**
+
+**List of Books**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.08.53%20PM.png)
+
+**Adding a new Book**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.09.49%20PM.png)
+
+**Book details page**
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.11.22%20PM.png)
+
+**Edit page to edit the book details**
 
 
 
