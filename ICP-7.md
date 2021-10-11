@@ -1,5 +1,7 @@
 **Name : Pujitha Talluri**
+
 **Group Number :11**
+
 **Email:st4f2@umsystem.edu**
 
 ***
@@ -15,5 +17,29 @@ In the above use case, implement update and delete functionality (user should ab
 Note: Change the UI if you are going to use the given code
 
 ***
+**Database**
+The database i used was local instance of the MongoDB  the connection string for the database was stored in a Config.js and was used  by the web server. The web server used the Mongoose library to interface with the database. The first step of working with the database was to establish a connection with local file
+
+***
+
+
+**Step 1:Next step is to create a schema module to interact with the database**
+
+**Code of the Book Model.**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.07.46%20PM.png)
+
+**Step 2: API calls to update and delete books.so i can retrieve, add, edit and delete books from the database**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.08.04%20PM.png)
+
+** The database with 2 entries:**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/WhatsApp%20Image%202021-10-10%20at%2011.27.26%20PM%20(3).jpeg)
+
+
+
+
+
 
 
