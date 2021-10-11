@@ -65,7 +65,14 @@ The typescript configure  the form  applies the form validation then sets each v
 **Book details page**
 ![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.11.22%20PM.png)
 
-**Edit page to edit the book details**
+**Edit page to edit the book details (to chandana)**
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/WhatsApp%20Image%202021-10-11%20at%2012.13.27%20AM.jpeg)
+
+Book details after updating the book Author name.
+
+![](https://github.com/puji1826/Web/blob/main/ICP7/doc/Screen%20Shot%202021-10-10%20at%2011.11.38%20PM.png)
+
 
 
 
