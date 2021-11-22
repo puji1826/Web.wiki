@@ -25,10 +25,6 @@ step2: The submitNewItem function takes the submission entry variable and adds i
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-puji1826/blob/main/documentation/Screenshot%20(274).png)
 
-Output:
-Application look and feel:
-
-
 **Task 2**
 
 **Countdown Timer**
@@ -37,9 +33,6 @@ Implementation:
 Input group to accept user input for a target date including a textbox and a submit button. When the submit button is clicked, the function setTime is called The styling for this first section is mostly Bootstrap, but the header has styling specified to change the font color to white and center it:
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-puji1826/blob/main/documentation/Screenshot%20(270).png)
-
-
-![](https://github.com/puji1826/Web/blob/main/ICP-5/documentation/Screenshot%20(167).png)
 
 step 2:
 The countTime function is called every second to display the countdown as long as the countdown is not negative. The display is updated by using the days, hours, minutes and seconds variables that are set in this function by taking the difference between the target time and current time and determining the amount of each unit in the time:
