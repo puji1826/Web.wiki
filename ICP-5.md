@@ -18,10 +18,10 @@ Then I added the following code to the routing module to provide page routing fo
 
 **Source Code: app.component.html**
 
-The  the page contains is input group of a textbox and button using Bootstrap to enter a task and pass it to the typescript variable submission and run the submitNewItem function when the button is clicked:
+The  the page contains is input group of a textbox and button using Bootstrap to enter a task and pass it to the typescript variable submission and run the Onsubmitfunction when the button is clicked:
 !![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-puji1826/blob/main/documentation/Screenshot%20(273).png)
 
-step2: The submitNewItem function takes the submission entry variable and adds it to the items list as a list of the task and a boolean of whether the task has been completed. After the user clicks the add list button, the task is added to the list and another items can be added by entering a new task in the textbox and pressing submit again
+step2: The Onsubmit function takes the submission entry variable and adds it to the items list as a list of the task and a boolean of whether the task has been completed. After the user clicks the add list button, the task is added to the list and another items can be added by entering a new task in the textbox and pressing submit again
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-puji1826/blob/main/documentation/Screenshot%20(274).png)
 
@@ -35,7 +35,7 @@ Input group to accept user input for a target date including a textbox and a sub
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-puji1826/blob/main/documentation/Screenshot%20(270).png)
 
 step 2:
-The countTime function is called every second to display the countdown as long as the countdown is not negative. The display is updated by using the days, hours, minutes and seconds variables that are set in this function by taking the difference between the target time and current time and determining the amount of each unit in the time:
+The countdown function is called every second to display the countdown as long as the countdown is not negative. The display is updated by using the days, hours, minutes and seconds variables that are set in this function by taking the difference between the target time and current time and determining the amount of each unit in the time:
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-puji1826/blob/main/documentation/Screenshot%20(271).png)
 
